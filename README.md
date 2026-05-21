@@ -25,6 +25,10 @@ docker run -it --rm \
   stm8-gdb:latest \
   stm8-gdb program.elf
 ```
-#### 6. Connect the target in stm8-gdb:
+#### 6. Check the container's connection to the network
+```
+docker ps --filter network=debug-net
+```
+#### 7. Connect the target in stm8-gdb:
 
 (gdb) `target extended-remote openocd:3333` 
